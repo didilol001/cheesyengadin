@@ -331,6 +331,11 @@
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
+      .cheesy-opening-cards--single {
+        grid-template-columns: 1fr;
+        max-width: 420px;
+      }
+
       .cheesy-opening-card {
         padding: 32px;
         border-radius: 24px;
@@ -377,20 +382,20 @@
   </style>
 
   <div class="cheesy-opening-wrapper">
-    <div class="cheesy-opening-label">New Location Opening</div>
+    <div class="cheesy-opening-label">Currently Closed</div>
 
     <h2 class="cheesy-opening-title">
-      Fresh spots.<br>
-      Same cheesy taste.
+      Short break.<br>
+      Back on 1 December.
     </h2>
 
     <p class="cheesy-opening-subtitle">
-      We are opening in St. Moritz and La Punt. Come by for fresh streetfood, good vibes and our full cheesy flavour.
+      We are currently closed and will reopen in St. Moritz on 1 December. See you soon for fresh streetfood, good vibes and our full cheesy flavour.
     </p>
 
-    <div class="cheesy-opening-cards">
+    <div class="cheesy-opening-cards cheesy-opening-cards--single">
       <article class="cheesy-opening-card">
-        <span class="cheesy-opening-date">08.06.2026</span>
+        <span class="cheesy-opening-date">Reopening 01.12.2026</span>
 
         <h3>St. Moritz</h3>
 
@@ -402,25 +407,7 @@
 
           <div class="cheesy-opening-info-row">
             <span class="cheesy-opening-icon">⏰</span>
-            <span>Open every day<br>11:00 – 20:00</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="cheesy-opening-card">
-        <span class="cheesy-opening-date">20.06.2026</span>
-
-        <h3>La Punt</h3>
-
-        <div class="cheesy-opening-info">
-          <div class="cheesy-opening-info-row">
-            <span class="cheesy-opening-icon">📍</span>
-            <span>Opening in La Punt</span>
-          </div>
-
-          <div class="cheesy-opening-info-row">
-            <span class="cheesy-opening-icon">⏰</span>
-            <span>Saturday & Sunday only<br>11:00 – 18:00</span>
+            <span>Currently closed<br>Back from 1 December</span>
           </div>
         </div>
       </article>
