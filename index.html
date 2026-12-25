@@ -108,6 +108,8 @@
   <h1 class="sr-only">Cheesy Engadin – Food Truck &amp; Catering in Samedan und dem Engadin</h1>
 
   <!-- 3 + 4. HERO with melting cheese overlay -->
+  <!-- .hero-stage: Video bleibt stehen, der "We're back"-Bereich schiebt sich beim Scrollen darüber -->
+  <div class="hero-stage">
   <section class="hero">
     <!-- melting cheese SVG sits between yellow header area and hero image -->
     <div class="hero-media">
@@ -155,7 +157,8 @@
       font-family: Inter, Arial, sans-serif;
       color: #111;
       box-sizing: border-box;
-      overflow: hidden;
+      position: relative;
+      z-index: 1;
     }
 
     .cheesy-opening-wrapper {
@@ -386,6 +389,7 @@
     </div>
   </div>
 </section>
+  </div>
 
   <!-- 6. INSTAGRAM GRID -->
   <section class="insta-grid" aria-label="Instagram feed">
