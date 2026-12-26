@@ -123,6 +123,19 @@ img { max-width: 100%; display: block; }
   font-weight: 600;
   letter-spacing: -0.2px;
 }
+.nav-group { display: contents; }
+/* Desktop: Schriftzug exakt in der Mitte, Links links und rechts davon */
+@media (min-width: 641px) {
+  .nav-inner { position: relative; min-height: 60px; }
+  .nav-logo { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+  .nav-links { flex: 1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 170px; }
+  .nav-group { display: flex; align-items: center; gap: 28px; white-space: nowrap; }
+  .nav-group:first-child { justify-content: flex-end; }
+}
+@media (min-width: 641px) and (max-width: 820px) {
+  .nav-links { column-gap: 146px; }
+  .nav-group { gap: 14px; }
+}
 .nav-links a.active { text-decoration: underline; text-underline-offset: 4px; }
 .nav-links a:hover { opacity: .7; }
 .nav-cheese-logo {
@@ -1334,7 +1347,7 @@ img { max-width: 100%; display: block; }
     padding: 13px 4px;
     border-bottom: 1px solid rgba(0,0,0,.08);
   }
-  .nav-links a:last-child { border-bottom: none; }
+  .nav-group:last-child a:last-child { border-bottom: none; }
   .nav-links a.active { text-decoration: none; color: #000; }
   .nav-diamond { display: none; }
 
