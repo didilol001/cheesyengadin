@@ -95,6 +95,7 @@ img { max-width: 100%; display: block; }
   top: 0;
   z-index: 50;
   background: var(--cheese);
+  box-shadow: 0 4px 10px rgba(0,0,0,.18);  /* Seiten ohne Käsewelle */
 }
 .nav-inner {
   max-width: 1200px;
@@ -183,12 +184,14 @@ img { max-width: 100%; display: block; }
 /* melting cheese drip: part of the sticky navbar */
 .cheese-drip {
   position: absolute;
-  top: calc(100% - 4px);  /* überlappt die Navbar, damit keine Naht sichtbar ist */
+  top: calc(100% - 10px); /* ragt unter die Navbar; Ränder werden unten weggeschnitten = keine Naht */
   left: 0;
   width: 100%;
   z-index: -1;            /* unter dem aufgeklappten Handy-Menü */
   line-height: 0;
   pointer-events: none;
+  filter: drop-shadow(0 4px 5px rgba(0,0,0,.28));  /* Schatten folgt der Welle */
+  clip-path: inset(5px 0 -30px 0);                 /* kein Schatten nach oben, saubere Kanten */
 }
 .cheese-drip svg {
   display: block;
